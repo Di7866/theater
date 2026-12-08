@@ -1,0 +1,94 @@
+.repertoire {
+  background-color: #202830;
+  padding: 48px 0 56px;
+}
+
+.repertoire__head {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.repertoire__title {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.repertoire__subtitle {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #cfd8e3;
+}
+
+.repertoire__viewport {
+  position: relative;
+}
+
+.repertoire__track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 6px 4px 14px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.repertoire__track::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background-color: #2c3a47;
+  color: #ffffff;
+  z-index: 5;
+  transition: background-color 0.25s ease, transform 0.2s ease, opacity 0.25s ease;
+}
+
+.scroll-button svg {
+  width: 22px;
+  height: 22px;
+}
+
+.scroll-button--prev {
+  left: -22px;
+}
+
+.scroll-button--next {
+  right: -22px;
+}
+
+.scroll-button:hover:not(:disabled) {
+  background-color: #82b1ff;
+  color: #131920;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.scroll-button:active:not(:disabled) {
+  transform: translateY(-50%) scale(0.94);
+}
+
+.scroll-button:disabled,
+.scroll-button.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 760px) {
+  .scroll-button {
+    display: none;
+  }
+}
