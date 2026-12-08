@@ -13,8 +13,8 @@
 ## Стек
 
 - React 18 + TypeScript
-- Vite 5 (сборка и дев-сервер)
-- React Router 7 (маршрутизация)
+- Vite 5
+- React Router 7
 - CSS-модули
 
 
